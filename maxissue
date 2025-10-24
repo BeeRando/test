@@ -1,0 +1,35 @@
+#include <iostream>
+
+
+class weapon{
+    public:
+        std::string name;
+        int range;
+        int slashdamage;
+        int bluntdamage;
+        int piercedamage;
+        int critdamage;
+    weapon(std::string name, int range, int slashdamage, int bluntdamage, int pierceddamage, int critdamage){
+        this->name = name;
+        this->range = range;
+        this->slashdamage = slashdamage;
+        this->bluntdamage = bluntdamage;
+        this->piercedamage = piercedamage;
+        this->critdamage = critdamage;
+    }
+
+    void describeweapon(){
+        int max = std::max(slashdamage)
+        std::cout << "This weapons name is " << name << ", and it does " << std::max(slashdamage, std::max(bluntdamage, std::max(piercedamage, critdamage))) << " damage" << '\n';
+    }};
+
+//******
+int main(){
+
+    // weapon sword1;
+    weapon sword2("Big Sword", 5, 50, 15, 10, 0);
+
+    sword2.describeweapon();
+
+    return 0;
+}
